@@ -1,0 +1,12 @@
+{
+  "ios": {
+    "latestVersion": "3.0",
+    "minimumSupportedVersion": "3.0",
+    "message": "Update IPTV Link for the latest improvements."
+  },
+  "tvos": {
+    "latestVersion": "3.0",
+    "minimumSupportedVersion": "3.0",
+    "message": "Update IPTV Link for the latest improvements."
+  }
+}
